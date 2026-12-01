@@ -223,7 +223,10 @@ def main_menu():
                c("  [0]", C.RED) + "  Exit")
         hline()
 
-        ch = input(c("\n  [»] Select: ", C.CYAN)).strip().upper()
+        try:
+            ch = input(c("\n  [»] Select: ", C.CYAN)).strip().upper()
+        except EOFError:
+            ch = "0"
 
         if ch == "0":
             LOG.close()
