@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ocrack"
+version = "1.0"
+description = "Professional hash and password cracker: dictionary, brute-force, mask, hybrid, combinator and Markov attacks, mutation rules, hash identification, entropy analysis and Unix crypt cracking across MD5/SHA/NTLM/MySQL and more"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "Khaled.s.Haddad" }]
+
+[project.optional-dependencies]
+bcrypt = ["bcrypt"]
+argon2 = ["argon2-cffi"]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+Ocrack = "ocrack.cli:main"
+
+[tool.setuptools]
+packages = ["ocrack"]
