@@ -13,7 +13,7 @@ Dictionary · Brute-force · Mask · Hybrid · Combinator · Markov · Mutation 
 </p>
 
 <p align="center">
-  <a href="https://github.com/owlsecx/OCrack/releases/tag/v1.0.1"><b>⬇️ Download v1.0.1</b></a> ·
+  <a href="https://github.com/owlsecx/OCrack/releases/tag/v1.0"><b>⬇️ Download v1.0</b></a> ·
   <a href="https://owlsec.org"><b>owlsec.org</b></a>
 </p>
 
@@ -89,7 +89,7 @@ script. That is Ocrack.
 ## 📥 Install / Download
 
 **Prebuilt Linux x86-64 binary** — download `Ocrack` from the
-[v1.0.1 release](https://github.com/owlsecx/OCrack/releases/tag/v1.0.1):
+[v1.0 release](https://github.com/owlsecx/OCrack/releases/tag/v1.0):
 
 ```bash
 chmod +x Ocrack
