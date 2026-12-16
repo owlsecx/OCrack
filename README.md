@@ -19,8 +19,7 @@ Dictionary · Brute-force · Mask · Hybrid · Combinator · Markov · Mutation 
 
 ---
 
-> ⚠️ **AUTHORISED TESTING ONLY** — Use Ocrack only on hashes and systems you own
-> or have explicit written permission to test. Unauthorised use is illegal.
+> ⚠️ **AUTHORISED USE ONLY** — Use Ocrack only on hashes and systems you own or have explicit written permission to test. Unauthorised use is illegal.
 
 ---
 
