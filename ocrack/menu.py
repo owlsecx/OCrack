@@ -43,6 +43,8 @@ from .modules import (
     module_wordlist_tools,
     show_help,
 )
+from .autocrack import module_auto
+from .potfile import show_potfile
 
 # ╔══════════════════════════════════════════════════════════════════════════════╗
 # ║  MAIN MENU                                                                   ║
@@ -191,6 +193,8 @@ MENU_ITEMS = [
     ("13", "Wordlist Tools",         "Sort, filter, merge wordlists",                  module_wordlist_tools),
     ("14", "Hash Extractor",         "Extract hashes from files",                      module_extract_hashes),
     ("15", "Unix Crypt Cracker",    "Crack $1$/$5$/$6$/bcrypt/DES shadow hashes",      module_unix_crypt),
+    ("A",  "Auto-Crack",            "Smart multi-stage attack chain",                 module_auto),
+    ("P",  "Potfile",               "Show cracked-hash cache",                        show_potfile),
 ]
 
 

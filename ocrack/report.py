@@ -33,7 +33,7 @@ class ReportEngine:
         ts   = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
         path = path or f"ocrack_report_{ts}.json"
         data = {
-            "tool":      "OCrack v1.0",
+            "tool":      "OCrack v2.0.0",
             "author":    "khaled.s.haddad",
             "website":   "owlsec.org",
             "generated": datetime.datetime.now().isoformat(),
@@ -49,7 +49,7 @@ class ReportEngine:
         path = path or f"ocrack_report_{ts}.txt"
         lines = [
             "=" * 70,
-            "  OCrack v1.0 — Report — owlsec.org",
+            "  OCrack v2.0.0 — Report — owlsec.org",
             f"  Generated : {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
             "=" * 70,
             "",

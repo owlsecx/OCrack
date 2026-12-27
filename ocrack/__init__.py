@@ -6,7 +6,7 @@
 # ║                                                                              ║
 # ║   Author  : khaled.s.haddad                                                  ║
 # ║   Website : owlsec.org                                                       ║
-# ║   Version : 1.0 — Debian Linux OS Edition                                   ║
+# ║   Version : 2.0.0 — Debian Linux OS Edition                                 ║
 # ║                                                                              ║
 # ║   License : For authorized penetration testing & CTF use only.              ║
 # ╚══════════════════════════════════════════════════════════════════════════════╝

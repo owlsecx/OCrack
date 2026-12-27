@@ -909,7 +909,7 @@ def show_help():
     w = min(_term_width(), 80)
     cprint()
     cprint(c("╔" + "═" * (w - 2) + "╗", C.CYAN))
-    cprint(c("║  OCrack v1.0 — Full Feature Guide" + " " * (w - 37) + "║", C.CYAN + C.BOLD))
+    cprint(c("║  OCrack v2.0.0 — Full Feature Guide" + " " * (w - 37) + "║", C.CYAN + C.BOLD))
     cprint(c("╠" + "═" * (w - 2) + "╣", C.CYAN))
 
     sections = [

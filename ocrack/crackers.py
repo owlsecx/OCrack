@@ -13,6 +13,7 @@ from .hashing import try_all_algos
 from .mask import mask_count, mask_generator, mask_to_charsets
 from .combinator import combinator
 from .stats import CrackStats
+from .potfile import potfile_add
 
 # ╔══════════════════════════════════════════════════════════════════════════════╗
 # ║  CRACKER ENGINE                                                              ║
@@ -30,6 +31,7 @@ class BaseCracker(ABC):
     def crack(self, *args, **kwargs): ...
 
     def _record(self, h_orig: str, plaintext: str, algo: str):
+        new = False
         with self._lock:
             if h_orig not in self._found:
                 self._found[h_orig] = {
@@ -39,7 +41,10 @@ class BaseCracker(ABC):
                     "elapsed":   round(self.stats.elapsed, 3),
                 }
                 self.stats.cracked += 1
-                LOG.crack(h_orig, plaintext, algo)
+                new = True
+        if new:
+            LOG.crack(h_orig, plaintext, algo)
+            potfile_add(h_orig, plaintext, algo)
 
 
 class DictCracker(BaseCracker):
@@ -144,6 +149,7 @@ class BruteForceCracker(BaseCracker):
                     algo = try_all_algos(candidate, hash_val)
                     if algo:
                         found = {"plaintext": candidate, "algo": algo, "tried": tried}
+                        potfile_add(hash_val, candidate, algo)
                         self._stop.set()
                         break
 
@@ -180,6 +186,7 @@ class MaskCracker(BaseCracker):
                 algo = try_all_algos(candidate, hash_val)
                 if algo:
                     found = {"plaintext": candidate, "algo": algo, "tried": tried}
+                    potfile_add(hash_val, candidate, algo)
                     self._stop.set()
                     break
                 if tried % 100000 == 0:

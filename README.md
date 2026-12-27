@@ -9,11 +9,11 @@ Dictionary · Brute-force · Mask · Hybrid · Combinator · Markov · Mutation 
   <img src="https://img.shields.io/badge/License-GPL--3.0--only-0a0a0a?style=flat-square&labelColor=b30000" alt="License GPL-3.0-only"/>
   <img src="https://img.shields.io/badge/Python-3.8%2B-0a0a0a?style=flat-square&labelColor=b30000" alt="Python 3.8+"/>
   <img src="https://img.shields.io/badge/OwlSec-Toolkit-0a0a0a?style=flat-square&labelColor=b30000" alt="OwlSec Toolkit"/>
-  <img src="https://img.shields.io/badge/Version-1.0-0a0a0a?style=flat-square&labelColor=b30000" alt="Version 1.0"/>
+  <img src="https://img.shields.io/badge/Version-2.0.0-0a0a0a?style=flat-square&labelColor=b30000" alt="Version 2.0.0"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/owlsecx/OCrack/releases/tag/v1.0"><b>⬇️ Download v1.0</b></a> ·
+  <a href="https://github.com/owlsecx/OCrack/releases/tag/v2.0.0"><b>⬇️ Download v2.0.0</b></a> ·
   <a href="https://owlsec.org"><b>owlsec.org</b></a>
 </p>
 
@@ -70,7 +70,10 @@ script. That is Ocrack.
 - **Benchmark** — hash throughput per algorithm
 - **Wordlist tools** — sort, filter, merge, deduplicate
 - **Threaded cracking** with a live progress view and **JSON report** export
-- **CLI mode** — `-i` identify, `-g` generate, `-H` crack, `-b` batch, `-M` mask
+- **Auto-crack** — smart multi-stage attack (`-A`): potfile → wordlist + rules → masks, with `--deep` for a larger search
+- **Potfile** — cracked hashes are remembered in `~/.ocrack` and skipped on the next run (`--show`, `--potfile`, `--no-potfile`)
+- **Rule files** — apply an external Hashcat-style rules file to the wordlist (`--rules`)
+- **CLI mode** — `-i` identify, `-g` generate, `-H` crack, `-A` auto, `-b` batch, `-M` mask
 - Pure Python standard library; optionally uses `bcrypt` / `argon2-cffi` when installed
 
 ---
@@ -88,7 +91,7 @@ script. That is Ocrack.
 ## 📥 Install / Download
 
 **Prebuilt Linux x86-64 binary** — download `Ocrack` from the
-[v1.0 release](https://github.com/owlsecx/OCrack/releases/tag/v1.0):
+[v2.0.0 release](https://github.com/owlsecx/OCrack/releases/tag/v2.0.0):
 
 ```bash
 chmod +x Ocrack
@@ -127,6 +130,12 @@ Ocrack -b hashes.txt -w rockyou.txt -t 8 -o report.json
 
 # mask attack
 Ocrack -M 5f4dcc3b5aa765d61d8327deb882cf99 --mask "?l?l?l?l?d?d"
+
+# auto-crack: potfile → wordlist + rules → masks
+Ocrack -A 5f4dcc3b5aa765d61d8327deb882cf99 -w rockyou.txt --rules best64.rule
+
+# show everything cracked so far (from the potfile)
+Ocrack --show
 ```
 
 ---

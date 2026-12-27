@@ -20,7 +20,7 @@ def banner():
    ╚═════╝  ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝"""
     cprint(c(art, C.CYAN))
     cprint(c("  ─" * (w // 2), C.CYAN))
-    cprint(c("  Password & Hash Cracker  v1.0  — Debian Linux OS Edition", C.MAGENTA + C.BOLD))
+    cprint(c("  Password & Hash Cracker  v2.0.0  — Debian Linux OS Edition", C.MAGENTA + C.BOLD))
     cprint(c("  Dictionary | Brute Force | Mask | Hybrid | PCFG | Markov | Rules", C.WHITE))
     cprint()
     cprint(c("  Author  : ", C.DIM) + c("khaled.s.haddad", C.CYAN) +
