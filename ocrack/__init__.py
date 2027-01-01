@@ -8,6 +8,7 @@
 # ║   Website : owlsec.org                                                       ║
 # ║   Version : 2.0.0 — Debian Linux OS Edition                                 ║
 # ║                                                                              ║
-# ║   License : For authorized penetration testing & CTF use only.              ║
+# ║   License : GPL-3.0-only                                                    ║
+# ║   Notice  : For authorized penetration testing & CTF use only.              ║
 # ╚══════════════════════════════════════════════════════════════════════════════╝
 

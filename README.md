@@ -1,4 +1,4 @@
-<h1 align="center">🦉 Ocrack</h1>
+<h1 align="center">🦉 OCrack</h1>
 
 <p align="center"><b>Professional Hash & Password Cracker</b><br/>
 Dictionary · Brute-force · Mask · Hybrid · Combinator · Markov · Mutation rules · Unix crypt</p>
